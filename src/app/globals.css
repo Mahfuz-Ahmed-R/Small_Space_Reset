@@ -533,3 +533,72 @@ table.data-table th { background: var(--surface2); font-weight: 700; }
   .article-wrap { max-width: 100%; padding: 0; }
   .tool-box { border: 1px solid #999; break-inside: avoid; }
 }
+
+/* Lively upgrade — photo-first hero, strips, method band (Tasty Plate inspired) */
+.lively-hero { padding: 48px 0 40px; background: linear-gradient(180deg, var(--accent-soft), var(--bg)); }
+.lively-hero h1 { font-size: clamp(2.4rem, 5.4vw, 4rem); }
+.lively-hero h1 em { color: var(--accent); }
+.lively-stats { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 0 0 20px; font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+.lively-stats strong { color: var(--ink); }
+.lively-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.lively-chips a { border: 1px solid var(--line); background: var(--surface); color: var(--ink); text-decoration: none; font-size: 0.85rem; font-weight: 600; padding: 7px 12px; border-radius: 999px; }
+.lively-chips a:hover { border-color: var(--accent); color: var(--accent); }
+.lively-cover { position: relative; border-radius: 18px; overflow: hidden; box-shadow: 0 24px 50px rgba(43, 26, 18, 0.22); border: 1px solid var(--line); background: var(--surface); }
+.lively-cover > img { width: 100%; height: 460px; object-fit: cover; }
+.lively-cover-bar { display: flex; justify-content: space-between; gap: 12px; align-items: center; padding: 12px 16px; background: #2b1a12; color: #f7ead9; font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.07em; }
+.lively-cover-bar a { color: #fff; text-decoration: none; font-weight: 700; text-transform: none; letter-spacing: 0; text-align: right; }
+.lively-cover-inset { position: absolute; right: 14px; bottom: 64px; width: 38%; border: 4px solid #fff; border-radius: 12px; overflow: hidden; box-shadow: 0 12px 28px rgba(0,0,0,0.25); transform: rotate(2deg); }
+.lively-cover-inset img { width: 100%; height: 130px; object-fit: cover; }
+.lively-strip { padding: 22px 0 6px; }
+.lively-strip-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+.lively-strip-item { position: relative; border-radius: 14px; overflow: hidden; text-decoration: none; color: #fff; min-height: 170px; display: flex; flex-direction: column; justify-content: flex-end; padding: 14px; isolation: isolate; }
+.lively-strip-item img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; transition: transform 0.35s ease; }
+.lively-strip-item::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 35%, rgba(43,26,18,0.88)); z-index: -1; }
+.lively-strip-item:hover img { transform: scale(1.05); }
+.lively-strip-item span { font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.07em; opacity: 0.9; }
+.lively-strip-item strong { font-family: var(--font-display), Georgia, serif; line-height: 1.2; }
+.lively-cats .lively-cat { padding: 0; overflow: hidden; }
+.lively-cat img { width: 100%; height: 110px; object-fit: cover; }
+.lively-cat strong, .lively-cat span { padding: 0 16px; }
+.lively-cat strong { padding-top: 12px; }
+.lively-cat span { padding-bottom: 14px; }
+.lively-card { border-radius: 16px; box-shadow: 0 8px 24px rgba(43,26,18,0.08); }
+.lively-card-img { position: relative; display: block; overflow: hidden; }
+.lively-card-img img { width: 100%; height: 210px; object-fit: cover; transition: transform 0.35s ease; }
+.lively-card:hover .lively-card-img img { transform: scale(1.04); }
+.lively-card-badge { position: absolute; left: 12px; bottom: 12px; background: #b3261e; color: #fff; font-size: 0.78rem; font-weight: 700; padding: 5px 10px; border-radius: 999px; }
+.lively-facts { display: flex; flex-wrap: wrap; gap: 6px; }
+.lively-facts span { background: var(--accent-soft); color: var(--muted); font-size: 0.8rem; padding: 4px 9px; border-radius: 999px; }
+.lively-facts strong { color: var(--ink); }
+.lively-method { background: #2b1a12; color: #f7ead9; padding: 52px 0; margin-top: 12px; }
+.lively-method h2 { font-size: clamp(1.9rem, 4vw, 2.7rem); margin: 0 0 10px; }
+.lively-method-kicker { color: #e8a37c; }
+.lively-method-intro { max-width: 44rem; color: #e6d5c3; margin: 0 0 28px; }
+.lively-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.lively-step { border-top: 2px solid rgba(247,234,217,0.35); padding-top: 16px; }
+.lively-step span { font-family: var(--font-display), Georgia, serif; font-size: 1.6rem; color: #e8a37c; }
+.lively-step h3 { margin: 6px 0; }
+.lively-step p { margin: 0; color: #e6d5c3; }
+.lively-about { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; align-items: stretch; }
+.lively-about-img { border-radius: 16px; overflow: hidden; border: 1px solid var(--line); background: var(--surface); }
+.lively-about-img img { width: 100%; height: 300px; object-fit: cover; }
+.lively-about-img p { margin: 0; padding: 12px 16px; color: var(--muted); font-size: 0.92rem; }
+.lively-gallery { margin: 26px 0; }
+.lively-gallery-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; margin-bottom: 14px; }
+.lively-gallery-head h2 { margin: 0; font-size: 1.5rem; }
+.lively-gallery-head span { color: var(--muted); font-size: 0.85rem; }
+.lively-gallery-grid { display: grid; grid-template-columns: 1.25fr 1fr; gap: 14px; }
+.lively-gallery figure { margin: 0; border-radius: 16px; overflow: hidden; border: 1px solid var(--line); background: var(--surface); }
+.lively-gallery img { width: 100%; height: 300px; object-fit: cover; }
+.lively-gallery figcaption { padding: 11px 14px; color: var(--muted); font-size: 0.92rem; }
+.lively-article-hero { border-radius: 18px !important; box-shadow: 0 18px 40px rgba(43,26,18,0.18); max-height: 520px; object-fit: cover; }
+@media (max-width: 900px) {
+  .lively-strip-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .lively-steps, .lively-about, .lively-gallery-grid { grid-template-columns: 1fr; }
+  .lively-cover > img { height: 340px; }
+}
+@media (max-width: 560px) {
+  .lively-strip-grid { grid-template-columns: 1fr; }
+  .lively-cover-inset { display: none; }
+  .lively-gallery img { height: 230px; }
+}

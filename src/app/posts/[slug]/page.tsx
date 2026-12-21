@@ -6,6 +6,7 @@ import { AuthorBox } from "@/components/AuthorBox";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { InteractiveCalculator } from "@/components/InteractiveCalculator";
 import { InteractiveChecklist } from "@/components/InteractiveChecklist";
+import { LivelyGallery } from "@/components/LivelyGallery";
 import { PrintableTemplate } from "@/components/PrintableTemplate";
 import { ReadingTools } from "@/components/ReadingTools";
 import { RecipeCard } from "@/components/RecipeCard";
@@ -96,7 +97,8 @@ export default async function ArticlePage({ params }: Props) {
           width={1200}
           height={800}
           priority
-          style={{ width: "100%", height: "auto", borderRadius: "var(--radius)", marginBottom: "18px" }}
+          className="lively-article-hero"
+          style={{ width: "100%", height: "auto", marginBottom: "18px" }}
         />
 
         <div className="honesty-banner">
@@ -113,6 +115,8 @@ export default async function ArticlePage({ params }: Props) {
             ))}
           </div>
         )}
+
+        <LivelyGallery />
 
         <SocialShare url={fullUrl} title={post.title} imageUrl={fullImg} />
 
