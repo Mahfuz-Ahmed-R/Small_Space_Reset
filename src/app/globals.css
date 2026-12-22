@@ -602,3 +602,7 @@ table.data-table th { background: var(--surface2); font-weight: 700; }
   .lively-cover-inset { display: none; }
   .lively-gallery img { height: 230px; }
 }
+
+.body-image { margin: 26px 0; }
+.body-image img { border-radius: 14px; display: block; }
+.body-image figcaption { color: var(--muted); font-size: 0.85rem; margin-top: 8px; }

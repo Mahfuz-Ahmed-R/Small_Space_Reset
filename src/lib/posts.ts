@@ -34,6 +34,12 @@ export interface FaqItem {
   a: string;
 }
 
+export interface BodyImage {
+  src: string;
+  alt: string;
+  caption: string;
+}
+
 export interface Post {
   slug: string;
   title: string;
@@ -46,6 +52,7 @@ export interface Post {
   updatedAt: string;
   image: string;
   imageAlt: string;
+  bodyImages?: { middle?: BodyImage; end?: BodyImage };
   excerpt: string;
   intro: string;
   honestyLabel: string;

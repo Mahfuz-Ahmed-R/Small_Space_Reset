@@ -6,7 +6,6 @@ import { AuthorBox } from "@/components/AuthorBox";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { InteractiveCalculator } from "@/components/InteractiveCalculator";
 import { InteractiveChecklist } from "@/components/InteractiveChecklist";
-import { LivelyGallery } from "@/components/LivelyGallery";
 import { PrintableTemplate } from "@/components/PrintableTemplate";
 import { ReadingTools } from "@/components/ReadingTools";
 import { RecipeCard } from "@/components/RecipeCard";
@@ -14,6 +13,16 @@ import { SocialShare } from "@/components/SocialShare";
 import { articleJsonLd, breadcrumbJsonLd } from "@/lib/ld";
 import { getAllPosts, getPostBySlug, getRelatedPosts } from "@/lib/posts";
 import { SITE_CONFIG, SITE_URL } from "@/lib/site-config";
+
+function BodyFigure({ img }: { img?: { src: string; alt: string; caption: string } }) {
+  if (!img) return null;
+  return (
+    <figure className="body-image">
+      <Image src={img.src} alt={img.alt} width={1200} height={800} style={{ width: "100%", height: "auto" }} />
+      <figcaption>{img.caption}</figcaption>
+    </figure>
+  );
+}
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -116,7 +125,6 @@ export default async function ArticlePage({ params }: Props) {
           </div>
         )}
 
-        <LivelyGallery />
 
         <SocialShare url={fullUrl} title={post.title} imageUrl={fullImg} />
 
@@ -190,6 +198,9 @@ export default async function ArticlePage({ params }: Props) {
 
         {post.sections.map((sec, idx) => (
           <div key={idx}>
+            {idx === Math.ceil(post.sections.length / 2) && (
+              <BodyFigure img={post.bodyImages?.middle} />
+            )}
             <section id={`sec-${idx}`} className="article-section">
               <h2>{sec.heading}</h2>
               {sec.paragraphs.map((p, pIdx) => (
@@ -205,6 +216,8 @@ export default async function ArticlePage({ params }: Props) {
             </section>
           </div>
         ))}
+
+        <BodyFigure img={post.bodyImages?.end} />
 
         {post.faqs.length > 0 && (
           <section className="tool-box" id="faq">
