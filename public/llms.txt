@@ -1,4 +1,4 @@
-# Small Space Reset
+﻿# Small Space Reset
 
 > Practical small-apartment declutter checklists, rental-friendly storage ideas, and calm reset routines.
 
@@ -24,3 +24,8 @@ Small Space Reset publishes practical, renter-safe organization checklists, room
 - Spring Cleaning Checklist Room by Room: /posts/spring-cleaning-checklist-room-by-room
 - Small Bathroom Storage Ideas for Renters: /posts/small-bathroom-storage-ideas-for-renters
 - 10-Minute Nightly Reset Routine for a Small Apartment: /posts/10-minute-nightly-reset-routine-for-a-small-apartment
+
+## Sitemap & Feed
+- [XML Sitemap](https://small-space-reset.pages.dev/sitemap.xml)
+- [RSS Feed](https://small-space-reset.pages.dev/feed.xml)
+
